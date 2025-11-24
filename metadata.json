@@ -1,0 +1,9 @@
+{
+  "name": "KisanMitr",
+  "description": "A comprehensive platform for farmers, retailers, and consumers featuring AI-driven crop advice, a marketplace, and agricultural utilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
